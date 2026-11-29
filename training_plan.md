@@ -61,7 +61,7 @@ Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle te
 ### T1 (30. 11. – 6. 12.) — ~40 km běhu, fitko až od čtvrtka
 - Po: volno
 - Út AM: easy 40 min Z2 (strop 160) + 6× 20 s rovinky
-- Út PM: HYROX okruh bez posilovny, 4 kola: BBJ 20 m / chodecké výpady 30 m / 15 kliků / 15 dřepů s výskokem / plank 45 s, R 2:00 mezi koly
+- Út PM: HYROX okruh na pokoji (2× 2 m), 4 kola, R 2:00: 10 burpees + 5 skoků z místa / 20 výpadů na místě (10/noha) / 15 kliků / 20 dřepů s výskokem / plank 45 s. Rozcvička 5 min, celkem ~35 min.
 - St: 2 km WU | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD (venku, rovina)
 - Čt AM: easy 30 min Z2
 - Čt PM: Síla A (dolní tělo + saně)
