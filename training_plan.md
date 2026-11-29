@@ -1,8 +1,21 @@
-# Tréninkový plán — HYROX Vídeň (solo Open, 19.–21. 2. 2027)
+# Tréninkový plán — HYROX Vídeň (solo Open, závod pátek 19. 2. 2027)
 
-Fáze: **specifický blok 1 (prosinec)** — 30. 11. 2026 – 3. 1. 2027
 Cíl závodu: pod 1:15:00, běhy 4:55–5:00 /km i po stanicích.
 Závodní váhy Open muži: sled push 152 kg, sled pull 103 kg (vč. saní), farmers 2× 24 kg, sandbag lunges 20 kg, wall balls 6 kg (100 op.).
+
+Místa: do 18. 12. Plzeň (Life Fitness Doubravka), od 19. 12. Děčín (From Factory Ústí n. L., plné HYROX vybavení).
+Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle termínů zkoušek.
+
+## Makrocyklus
+| Týdny | Datum | Fáze |
+|---|---|---|
+| T1–T3 | 30. 11. – 20. 12. | Specifický blok 1, růst objemu |
+| T4 | 21. – 27. 12. | Odlehčení + plná simulace (Ne 27. 12.) |
+| T5 | 28. 12. – 3. 1. | Regenerace po simulaci → návrat |
+| T6–T9 | 4. 1. – 31. 1. | Specifický blok 2 (závodní tempo pod únavou), úpravy podle zkoušek |
+| T10 | 1. – 7. 2. | Poslední těžký týden, mini simulace (4 km + 4 stanice) |
+| T11 | 8. – 14. 2. | Začátek taperu, objem −30 %, intenzita zůstává |
+| T12 | 15. – 19. 2. | Taper, objem −50 %, Po/St krátké závodní úseky, Čt volno, **Pá 19. 2. závod** |
 
 ## Tempa a tepové stropy (HRmax 203, LTHR ~185)
 | Typ | Tempo | TF |
@@ -10,71 +23,76 @@ Závodní váhy Open muži: sled push 152 kg, sled pull 103 kg (vč. saní), far
 | Easy / Z2 | 6:15–6:45 /km | strop 160 |
 | Long run | 6:10–6:40 /km | strop 162 |
 | Prahové (tempo) | 4:50–5:00 /km | 178–188, strop 190 |
-| Intervaly VO2 | 4:10–4:20 /km | do 192 |
-| Běh v Bricku | 4:45–4:55 /km | bez stropu, řídí se tempem |
+| Intervaly VO2 | 4:05–4:20 /km | do 195 |
+| Běh v Bricku | 4:45–4:55 /km | řídí se tempem |
 | SkiErg / Row v Bricku (závodní) | ski 2:10–2:15 /500m, row 2:17–2:22 /500m | — |
-| SkiErg / Row intervaly (kapacita) | 1:52–1:58 /500m | — |
+| SkiErg / Row intervaly (kapacita) | 1:50–1:56 /500m | — |
 
-## Týdenní šablona (7 tréninků / 6 dní)
+## Týdenní šablona (8 tréninků / 6 dní)
 - **Po** — volno (chůze, mobilita 15 min)
-- **Út AM** — easy 30–35 min Z2
+- **Út AM** — easy 35–40 min Z2
 - **Út PM** — Síla A: dolní tělo + saně
 - **St** — kvalitní běh (prahovka / intervaly, střídá se)
-- **Čt** — Síla B: horní tělo + WB, BBJ, lunges + Ski/Row intervaly
-- **Pá** — easy 40–50 min Z2 + 6× 20 s rovinky
+- **Čt AM** — easy 30 min Z2 nebo SkiErg 20 min Z2 (když bolí nohy)
+- **Čt PM** — Síla B: horní tělo + WB, BBJ, lunges + Ski/Row intervaly
+- **Pá** — easy 45–55 min Z2 + 6× 20 s rovinky
 - **So** — Brick / HYROX compromised running (klíčový trénink)
-- **Ne** — long run (lichý týden) / progresivní 10 km (sudý týden)
+- **Ne** — long run (lichý týden) / progresivní běh (sudý týden)
 
 ### Síla A (Út PM)
-- Zadní dřep 4× 5 (RPE 8)
-- Rumunský mrtvý tah 3× 8
-- Sled push 6× 25 m @ 172 kg (závod +20 kg), R 90 s
-- Sled pull 4× 25 m @ 115 kg, R 90 s
-- Core: plank s tahem 3× 40 s, Pallof 3× 10/str.
+- Zadní dřep 5× 5 (RPE 8)
+- Rumunský mrtvý tah 4× 8
+- Bulharský dřep 3× 8/noha
+- Sled push 8× 25 m @ 172 kg (závod +20 kg), R 75 s
+- Sled pull 6× 25 m @ 120 kg, R 75 s
+- Core: plank s tahem 3× 45 s, Pallof 3× 10/str.
 
-### Síla B (Čt)
+### Síla B (Čt PM)
 - Tlak na lavici nebo OHP 4× 6
-- Shyby 4× (max − 1), přítahy činky 3× 10
-- Wall balls 5× 20 nepřerušeně, R 45 s (6 kg, 3 m)
-- Burpee broad jump 4× 20 m, R 60 s
-- Sandbag lunges 20 kg 3× 25 m
-- Finiš (střídat týdně): SkiErg 5× 500 m @ 1:55, R 1:00 / Row 5× 500 m @ 1:55, R 1:00
+- Shyby 5× (max − 1), přítahy činky 3× 10
+- Wall balls 5× 25 nepřerušeně, R 45 s (6 kg, 3 m)
+- Burpee broad jump 5× 20 m, R 45 s
+- Sandbag lunges 20 kg 4× 25 m
+- Farmers 2× 24 kg 4× 50 m
+- Finiš (střídat týdně): SkiErg 6× 500 m @ 1:52–1:55, R 1:00 / Row 6× 500 m @ 1:52–1:55, R 1:00
 
 ## Týden po týdnu
 
-### T1 (30. 11. – 6. 12.) — nástup, ~37 km běhu
-- St: 2 km WU | 3× 2 km @ 4:55–5:00, R 2:00 klus | 2 km CD
-- So: Brick A — 4× (1 km @ 4:50 → stanice): SkiErg 1000 m / sled push 50 m / sled pull 50 m / BBJ 80 m. Závodní váhy.
-- Ne: long 13 km Z2, gel 30 g ve 40. min
+### T1 (30. 11. – 6. 12.) — ~42 km běhu
+- St: 2 km WU | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD
+- So: Brick A — 5× (1 km @ 4:50 → stanice): SkiErg 1000 m / push 50 m / pull 50 m / BBJ 80 m / WB 50. Závodní váhy.
+- Ne: long 14 km Z2, gel 30 g ve 40. min
 
-### T2 (7. – 13. 12.) — rozvoj, ~38 km
-- St: 2 km WU | 6× 1 km @ 4:15, R 90 s | 2 km CD
-- So: Brick B — 4× (1 km @ 4:50 → stanice): Row 1000 m / farmers 200 m / lunges 100 m / WB 100
-- Ne: 10 km progresivně — 7 km 6:20, 3 km 5:10
+### T2 (7. – 13. 12.) — ~46 km
+- St: 2 km WU | 7× 1 km @ 4:10–4:15, R 90 s | 2 km CD
+- So: Brick B — 5× (1 km @ 4:50 → stanice): Row 1000 m / farmers 200 m / lunges 100 m / WB 100 / BBJ 40 m
+- Ne: 12 km progresivně — 8 km 6:15, 4 km 5:05
 
-### T3 (14. – 20. 12.) — vrchol bloku, ~42 km
-- St: 2 km WU | 2× 3 km @ 4:50–4:55, R 3:00 | 2 km CD
-- So: Brick C — 6× (1 km @ 4:50 → stanice): ski / push / pull / BBJ / row / WB 100. Měř přechody (Roxzone).
-- Ne: long 15 km Z2, posledních 3 km @ 5:30, 2 gely (40. a 70. min)
+### T3 (14. – 20. 12.) — ~50 km (Po–Pá Plzeň, So–Ne Ústí)
+- St: 2 km WU | 3× 3 km @ 4:50–4:55, R 3:00 | 2 km CD
+- So (From Factory Ústí): Brick C — 7× (1 km @ 4:50 → stanice) v závodním pořadí bez wall balls, poslední 1 km @ 4:40. Měř přechody (Roxzone).
+- Ne: long 16 km Z2, posledních 4 km @ 5:20, 2 gely (40. a 75. min)
 
-### T4 (21. – 27. 12.) — odlehčení + simulace, ~22 km + simulace
-- Út PM: Síla A na 60 % objemu, saně bez navýšení
-- St: 2 km WU | 4× 1 km @ 4:20, R 2:00 | 2 km CD
-- Čt: Síla B zkrácená (bez finiše)
+### T4 (21. – 27. 12.) — odlehčení, ~25 km + simulace
+- Út PM: Síla A na 60 % objemu
+- St: 2 km WU | 5× 1 km @ 4:15, R 2:00 | 2 km CD
+- Čt: Síla B zkrácená (bez finiše), bez Čt AM
 - Pá: easy 30 min + rovinky
-- So: volno nebo 20 min výklus
-- **Ne 27. 12.: plná simulace HYROX — MaxFitness Smíchov** (ověřit otevírací dobu o svátcích). Závodní pořadí, váhy, tempo 4:55–5:00 na všech 8 km, ski 2:13, row 2:20. Výživa jako v závodě.
+- So: 20 min výklus + 4× 100 m stupňované
+- **Ne 27. 12.: plná simulace HYROX** — MaxFitness Smíchov (ověřit otevírací dobu o svátcích), záloha From Factory Ústí. Závodní pořadí, váhy, cíl běhy 4:55–5:00, ski 2:13, row 2:20. Výživa jako v závodě.
 
-### T5 (28. 12. – 3. 1.) — regenerace po simulaci + návrat, ~32 km
-- Po–Út: volno / easy 30 min
-- St: tempo 25 min souvisle @ 4:55–5:00
-- Čt: Síla B
-- Pá: easy 40 min
+### T5 (28. 12. – 3. 1.) — ~40 km
+- Po: volno | Út: easy 35 min (bez síly)
+- St: tempo 30 min souvisle @ 4:55
+- Čt: Síla B + easy 30 min
+- Pá: easy 45 min + rovinky
 - So: Brick podle slabin ze simulace
-- Ne: 10 km progresivně
+- Ne: 12 km progresivně
 
 ## Pravidla úprav
 - Ranní klidový tep +7 bpm nad průměr nebo RPE easy běhu > 4 → St/So zkrátit na polovinu.
-- Drift (Pa:HR) na Z2 běhu > 5 % dva běhy po sobě → T+1 bez intenzity.
-- Nevyspání < 6 h → kvalitní trénink přesunout, ne odmazat.
-- Leden (T6–T11) se nastaví podle výsledku simulace 27. 12.
+- Drift (Pa:HR) na Z2 běhu > 5 % dva běhy po sobě → další den bez intenzity.
+- Nevyspání < 6 h → kvalitní trénink přesunout, ne smazat.
+- Den zkoušky: max easy 30 min nebo volno. Den před zkouškou: bez Bricku a bez maximálních intervalů.
+- Priorita při škrtání: 1. Brick (So), 2. kvalitní běh (St), 3. Síla A, 4. long run, 5. Síla B, 6. easy běhy.
+- RPE (1–10) psát do popisu každé aktivity ve tvaru `RPE 7`.
