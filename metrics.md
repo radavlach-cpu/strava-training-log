@@ -6,7 +6,7 @@ Od prosince 2026 končí Strava Premium. Relative Effort, Fitness & Freshness, p
 - **Zónový TRIMP (Edwards)** = Σ minut v zóně × váha zóny (Z1 = 1 … Z5 = 5). Zóny: Z1 ≤ 130, Z2 131–162, Z3 163–178, Z4 179–194, Z5 ≥ 195.
 - Není to stejná škála jako Strava Relative Effort (RE je proprietární a nelineární). Kalibrace z listopadu 2026: RE ≈ 0,6–0,7 × TRIMP u souvislých běhů, ≈ 0,4–0,45 × TRIMP u intervalů. Trend se proto vede jen v TRIMP, se starými RE se přímo nesrovnává.
   - Long 29. 11.: TRIMP 147 (RE 89) | Půlmaraton 22. 11.: TRIMP 391 (RE 272) | Intervaly 28. 11.: TRIMP 141 (RE 61)
-- **sRPE** (Foster) = RPE (1–10) × minuty. Hlavní metrika pro silové tréninky a Bricky, kde je průměrná TF z hrudního pásu nespolehlivá. RPE psát do popisu aktivity ve tvaru `RPE 7`.
+- **sRPE** (Foster) = RPE (1–10) × minuty. Jen záloha, když chybí TF data. Hrudní pás od 11/2026 měří spolehlivě i v posilovně, takže TRIMP se počítá u všech tréninků.
 
 ## 2. Forma a únava
 - **ATL** = exponenciální průměr denní zátěže 7 dní, **CTL** = 42 dní, **TSB (forma)** = CTL − ATL.

@@ -58,8 +58,14 @@ Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle te
 
 ## Týden po týdnu
 
-### T1 (30. 11. – 6. 12.) — ~42 km běhu
-- St: 2 km WU | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD
+### T1 (30. 11. – 6. 12.) — ~40 km běhu, fitko až od čtvrtka
+- Po: volno
+- Út AM: easy 40 min Z2 (strop 160) + 6× 20 s rovinky
+- Út PM: HYROX okruh bez posilovny, 4 kola: BBJ 20 m / chodecké výpady 30 m / 15 kliků / 15 dřepů s výskokem / plank 45 s, R 2:00 mezi koly
+- St: 2 km WU | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD (venku, rovina)
+- Čt AM: easy 30 min Z2
+- Čt PM: Síla A (dolní tělo + saně)
+- Pá: Síla B jen horní tělo (bez WB, BBJ, lunges) + Row 6× 500 m @ 1:52–1:55, R 1:00
 - So: Brick A — 5× (1 km @ 4:50 → stanice): SkiErg 1000 m / push 50 m / pull 50 m / BBJ 80 m / WB 50. Závodní váhy.
 - Ne: long 14 km Z2, gel 30 g ve 40. min
 
@@ -95,4 +101,4 @@ Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle te
 - Nevyspání < 6 h → kvalitní trénink přesunout, ne smazat.
 - Den zkoušky: max easy 30 min nebo volno. Den před zkouškou: bez Bricku a bez maximálních intervalů.
 - Priorita při škrtání: 1. Brick (So), 2. kvalitní běh (St), 3. Síla A, 4. long run, 5. Síla B, 6. easy běhy.
-- RPE (1–10) psát do popisu každé aktivity ve tvaru `RPE 7`.
+- Hrudní pás měří spolehlivě i v posilovně (ověřeno 11/2026), zátěž se počítá z TF u všech tréninků. RPE do popisu je volitelné.
