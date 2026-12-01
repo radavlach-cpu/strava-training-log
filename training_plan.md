@@ -95,6 +95,22 @@ Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle te
 - So: Brick podle slabin ze simulace
 - Ne: 12 km progresivně
 
+## Po HYROX: blok na Půlmaraton Plzeňského kraje (So 24. 4. 2027)
+Orientační rámec, detailně se rozepíše po Vídni podle regenerace a výsledku.
+Cíl: A 1:45 (4:59 /km), B 1:49 (5:10 /km), C pod 1:53. Závodní tempo (HMP) se zpřesní po generálce 10. 4.
+
+| Týdny | Datum | Fáze | Běh/týden | Klíčové tréninky |
+|---|---|---|---|---|
+| P1 | 20. – 28. 2. | Regenerace po HYROX | 15–25 km | jen easy Z2, síla lehce, žádná intenzita první 4–5 dní |
+| P2–P4 | 1. – 21. 3. | Budování objemu | 35 → 45 km | 1× prahovka (3× 2–3 km @ 4:55–5:00), long 14 → 18 km Z2, síla 2× udržovací, stanice HYROX ven |
+| P5–P6 | 22. 3. – 4. 4. | Specifický blok | 45–50 km | HMP bloky (3× 3 km → 2× 5 km @ HMP), intervaly 6× 1 km @ 4:20, long 18–20 km s posledními 5 km @ HMP |
+| P7 | 5. – 11. 4. | Vrchol + generálka | ~45 km | **So 10. 4.: generálka 10 km závod / test @ HMP−10 s** nebo 15 km s 10 km @ HMP |
+| P8 | 12. – 18. 4. | Taper | −30 % | St 3× 2 km @ HMP, long max 14 km |
+| P9 | 19. – 24. 4. | Závodní týden | −50 % | Út 4× 1 km @ HMP, Čt 20 min + rovinky, Pá volno/výklus, **So 24. 4. závod** |
+
+Týdenní šablona (P2–P7): 4–5 běhů (easy, kvalita, easy + rovinky, long, volitelně easy), 2× síla (Út, Čt), Po volno.
+Závodní taktika: km 1–3 o 5–10 s pomaleji než HMP, 4–15 na HMP, od 16. km podle sil. Gely ~35. a ~70. min, voda na každé občerstvovačce.
+
 ## Pravidla úprav
 - Ranní klidový tep +7 bpm nad průměr nebo RPE easy běhu > 4 → St/So zkrátit na polovinu.
 - Drift (Pa:HR) na Z2 běhu > 5 % dva běhy po sobě → další den bez intenzity.

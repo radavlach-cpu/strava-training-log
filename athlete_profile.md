@@ -26,10 +26,13 @@
    - Běžecké úseky (8 × 1 km): tempo nejhůře **5:00 /km**, i po stanicích
    - Velká výhra: celkový čas **pod 75 min**
    - Priorita tréninku do února: prahovky + Brick (běh pod únavou ze stanic), long run max 1× za 1–2 týdny
-2. **Maraton pod 4:00:00 — do konce roku 2027** (po HYROX)
+2. **Půlmaraton Plzeňského kraje — sobota 24. 4. 2027, Plzeň** (první oficiální půlmaraton, 9 týdnů po HYROX)
+   - Odhad (prosinec 2026): A 1:45 (4:59 /km), B 1:49 (5:10 /km), C pod 1:53 (5:21 /km). Revize po HYROX a po generálce 10. 4.
+   - Výživa: 2 gely (~35. a ~70. min), cíl 40–60 g sacharidů/h
+3. **Maraton pod 4:00:00 — do konce roku 2027** (po HYROX)
    - Cílové průměrné tempo: 5:41 /km
    - Maratonský blok až po HYROX a 2–3 týdnech volnějšího tréninku
-3. **Dlouhodobě:** Ironman v dobrém čase
+4. **Dlouhodobě:** Ironman v dobrém čase
 
 **Průběžné cíle**
 - Zlepšení běžecké ekonomiky na prahovém tempu a udržení nízkého cardiac driftu při kombinované zátěži.
