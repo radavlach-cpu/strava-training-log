@@ -69,17 +69,15 @@ Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle te
 - So: Brick A — 5× (1 km @ 4:50 → stanice): SkiErg 1000 m / push 50 m / pull 50 m / BBJ 80 m / WB 50. Závodní váhy.
 - Ne: long 14 km Z2, gel 30 g ve 40. min
 
-### T2 (7. – 13. 12.) — po auditu W49, upraveno podle školy, ~38 km
+### T2 (7. – 13. 12.) — finální po auditu W49, ~38 km, 7–8 tréninků
 - Po: volno
-- Út (den před zápočtem): easy 30 min Z2 (strop 160) + 6× 20 s rovinky — jediný trénink
-- St PM (po zápočtu TEL): Síla A (dřep, RDL, bulharský dřep, push 8× 25 m @ 172 kg, pull 6× 25 m @ 120 kg)
-- Čt AM (odpoledne odjezd domů): prahovka 2 km WU + rozcvička holení | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD, TF 180–190
-- Pá AM: easy 40 min Z2 + rovinky
-- Pá PM: Síla B (horní tělo) + WB EMOM 10 min × 12 op. (From Factory Ústí)
-- So večer (dopoledne trhy): 10 km progresivně — 6 km @ 6:15 (TF ≤160), 4 km @ 5:05
-- Ne: Brick B 5× (1 km @ 4:50 → stanice): Row 1000 m / farmers 200 m / lunges 100 m / WB 100 / BBJ 40 m
-
-Rozcvička před rychlým během (pravá holeň ozvala 4. 12. na tempu): 10 min klus, 2× 10 m chůze po patách, 15 zvedů špiček proti zdi (tibialis), 15 výponů, 4× 80 m stupňovaně. Bolest > 3/10 v úseku → úsek ukončit, doklusat.
+- Út: easy 40 min Z2 (TF ≤160) + 6× 20 s rovinky (jediný trénink, škola)
+- St odpo (po zápočtu TEL): Síla A (dřep 5×5, RDL 4×8, bulharský dřep 3×8, push 8× 25 m @ 172 kg, pull 6× 25 m @ 120 kg, core)
+- Čt ráno: prahovka 2 km WU + rozcvička | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD, TF 180–190 (odpoledne cesta domů)
+- Pá ráno: easy 30 min (nepovinné) | Pá odpo: Síla B (horní tělo) + WB EMOM 10 min × 12
+- So večer (po trzích): 10 km — 6 km @ 6:15 (TF ≤160), 4 km @ 5:05
+- Ne: Brick 5× (1 km @ 4:50 → stanice): Row 1000 m / farmers 200 m / lunges 100 m / WB 100 / BBJ 40 m
+- Holeň (pravá, ozvala se na tempu 4. 12.): před každým rychlejším během 10 min rozcvička; ostrá/bodová bolest → stop
 
 ### T3 (14. – 20. 12.) — ~50 km (Po–Pá Plzeň, So–Ne Ústí)
 - St: 2 km WU | 3× 3 km @ 4:50–4:55, R 3:00 | 2 km CD
