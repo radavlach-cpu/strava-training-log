@@ -1,4 +1,10 @@
 activity_id,date,name,sport_type,distance_km,moving_time_sec,moving_time_fmt,avg_pace_or_speed,avg_hr,max_hr,avg_cadence,avg_watts,elevation_gain_m,suffer_score,file_path
+21246581261,2026-12-06,HYROX,HighIntensityIntervalTraining,0,2926,0:48:46,,161,192,,,0,77,activities/2026-12/2026-12-06_hiit_21246581261.md
+21242591937,2026-12-05,Sauna,Workout,0,1500,0:25:00,,,,,,0,,activities/2026-12/2026-12-05_workout_21242591937.md
+21237147439,2026-12-05,Long,Run,14.86,5497,1:31:37,6:10 /km,163,176,,,12,154,activities/2026-12/2026-12-05_run_21237147439.md
+21223312364,2026-12-04,Tempo,Run,5.16,1748,0:29:08,5:39 /km,169,190,,,21,62,activities/2026-12/2026-12-04_run_21223312364.md
+21217686614,2026-12-03,FullBody,Workout,0,3670,1:01:10,,110,157,,,0,10,activities/2026-12/2026-12-03_workout_21217686614.md
+21187053744,2026-12-01,easy,Run,5.93,2302,0:38:22,6:28 /km,,,,,82,,activities/2026-12/2026-12-01_run_21187053744.md
 21166175385,2026-11-29,Long,Run,9.96,4028,1:07:08,6:45 /km,157,176,,,17,89,activities/2026-11/2026-11-29_run_21166175385.md
 21151540738,2026-11-28,Intervals,Run,8.8,3489,0:58:09,4:17 /km (intervals),151,191,,,0,61,activities/2026-11/2026-11-28_run_21151540738.md
 21128555742,2026-11-26,FullBody,Workout,0,3752,1:02:32,,107,159,,,0,10,activities/2026-11/2026-11-26_workout_21128555742.md
