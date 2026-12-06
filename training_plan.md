@@ -69,10 +69,16 @@ Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle te
 - So: Brick A — 5× (1 km @ 4:50 → stanice): SkiErg 1000 m / push 50 m / pull 50 m / BBJ 80 m / WB 50. Závodní váhy.
 - Ne: long 14 km Z2, gel 30 g ve 40. min
 
-### T2 (7. – 13. 12.) — ~46 km
-- St: 2 km WU | 7× 1 km @ 4:10–4:15, R 90 s | 2 km CD
-- So: Brick B — 5× (1 km @ 4:50 → stanice): Row 1000 m / farmers 200 m / lunges 100 m / WB 100 / BBJ 40 m
-- Ne: 12 km progresivně — 8 km 6:15, 4 km 5:05
+### T2 (7. – 13. 12.) — po auditu W49, ~38 km (+ volitelně 4,5)
+- Po: volno
+- Út AM: easy 30 min Z2 (strop 160) + 6× 20 s rovinky
+- Út PM: Síla A (dřep, RDL, bulharský dřep, push 8× 25 m @ 172 kg, pull 6× 25 m @ 120 kg)
+- St (zápočet TEL): volitelně easy 30 min, jinak mobilita
+- Čt AM: prahovka 2 km WU | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD, TF v úsecích 180–190
+- Čt PM: Síla B (horní tělo) + WB EMOM 10 min × 12 op.
+- Pá: easy 40 min Z2 + rovinky
+- So (trhy 11–12): Brick B 5× (1 km @ 4:50 → stanice): Row 1000 m / farmers 200 m / lunges 100 m / WB 100 / BBJ 40 m
+- Ne (trhy 11–12): 10 km progresivně — 6 km @ 6:15 (TF ≤160), 4 km @ 5:05
 
 ### T3 (14. – 20. 12.) — ~50 km (Po–Pá Plzeň, So–Ne Ústí)
 - St: 2 km WU | 3× 3 km @ 4:50–4:55, R 3:00 | 2 km CD
