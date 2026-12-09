@@ -69,14 +69,14 @@ Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle te
 - So: Brick A — 5× (1 km @ 4:50 → stanice): SkiErg 1000 m / push 50 m / pull 50 m / BBJ 80 m / WB 50. Závodní váhy.
 - Ne: long 14 km Z2, gel 30 g ve 40. min
 
-### T2 (7. – 13. 12.) — finální po auditu W49, ~38 km, 7–8 tréninků
+### T2 (7. – 13. 12.) — finální, upraveno 9. 12. (přehozeno kvůli fitku), ~38 km
 - Po: volno
-- Út: easy 40 min Z2 (TF ≤160) + 6× 20 s rovinky (jediný trénink, škola)
+- Út: easy 40 min Z2 (TF ≤160) + 6× 20 s rovinky
 - St odpo (po zápočtu TEL): Síla A (dřep 5×5, RDL 4×8, bulharský dřep 3×8, push 8× 25 m @ 172 kg, pull 6× 25 m @ 120 kg, core)
-- Čt ráno: prahovka 2 km WU + rozcvička | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD, TF 180–190 (odpoledne cesta domů)
-- Pá ráno: easy 30 min (nepovinné) | Pá odpo: Síla B (horní tělo) + WB EMOM 10 min × 12
-- So večer (po trzích): 10 km — 6 km @ 6:15 (TF ≤160), 4 km @ 5:05
-- Ne: Brick 5× (1 km @ 4:50 → stanice): Row 1000 m / farmers 200 m / lunges 100 m / WB 100 / BBJ 40 m
+- Čt ráno: Brick 5× (1 km @ 4:50 → stanice): Row 1000 m / farmers 200 m / lunges 100 m / WB 100 / BBJ 40 m (odpoledne cesta domů)
+- Pá ráno: easy 30 min (nepovinné) | Pá odpo: Síla B (horní tělo), bez WB (byly ve čtvrtek)
+- So večer (po trzích): prahovka 2 km WU + rozcvička | 3× 2,5 km @ 4:55, R 2:00 klus | 2 km CD, TF 180–190
+- Ne: 10 km progresivně — 6 km @ 6:15 (TF ≤160), 4 km @ 5:05
 - Holeň (pravá, ozvala se na tempu 4. 12.): před každým rychlejším během 10 min rozcvička; ostrá/bodová bolest → stop
 
 ### T3 (14. – 20. 12.) — ~50 km (Po–Pá Plzeň, So–Ne Ústí)
