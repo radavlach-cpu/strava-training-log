@@ -1,4 +1,8 @@
 activity_id,date,name,sport_type,distance_km,moving_time_sec,moving_time_fmt,avg_pace_or_speed,avg_hr,max_hr,avg_cadence,avg_watts,elevation_gain_m,suffer_score,file_path
+21294939686,2026-12-10,HYROX,HighIntensityIntervalTraining,5.00,3720,1:02:00,,,,,,0,,activities/2026-12/2026-12-10_hiit_21294939686.md
+21290112818,2026-12-09,FullBody,Workout,0,4816,1:20:16,,,,,,0,,activities/2026-12/2026-12-09_workout_21290112818.md
+21270786255,2026-12-08,Easy,Run,4.10,1653,0:27:33,6:43 /km,157,173,,,42,,activities/2026-12/2026-12-08_run_21270786255.md
+21263023628,2026-12-07,Procházka,Walk,2.05,1273,0:21:13,10:21 /km,,,,,8,,activities/2026-12/2026-12-07_walk_21263023628.md
 21246581261,2026-12-06,HYROX,HighIntensityIntervalTraining,0,2926,0:48:46,,161,192,,,0,77,activities/2026-12/2026-12-06_hiit_21246581261.md
 21242591937,2026-12-05,Sauna,Workout,0,1500,0:25:00,,,,,,0,,activities/2026-12/2026-12-05_workout_21242591937.md
 21237147439,2026-12-05,Long,Run,14.86,5497,1:31:37,6:10 /km,163,176,,,12,154,activities/2026-12/2026-12-05_run_21237147439.md
