@@ -8,6 +8,14 @@ Od prosince 2026 končí Strava Premium. Relative Effort, Fitness & Freshness, p
   - Long 29. 11.: TRIMP 147 (RE 89) | Půlmaraton 22. 11.: TRIMP 391 (RE 272) | Intervaly 28. 11.: TRIMP 141 (RE 61)
 - **sRPE** (Foster) = RPE (1–10) × minuty. Jen záloha, když chybí TF data. Hrudní pás od 11/2026 měří spolehlivě i v posilovně, takže TRIMP se počítá u všech tréninků.
 
+## 1b. Přepočet sRPE → TRIMP-ekvivalent (když chybí TF)
+sRPE (RPE × min) je jiná škála než zónový TRIMP — nesčítat je dohromady. Kalibrace z Radkových tréninků s TF i RPE:
+- HYROX/Brick: 6. 12. RPE 8 × 49 min = 390 sRPE ↔ TRIMP 127 → koeficient ~0,33
+- FullBody silová: 26. 11. RPE 6 × 62 min = 375 sRPE ↔ TRIMP ~65 (∅ TF 107, skoro celé Z1) → koeficient ~0,18
+- Tempo běh: 4. 12. RPE 5 × 29 min = 146 sRPE ↔ TRIMP 86 → koeficient ~0,59
+Použití: TRIMP-ekv. = sRPE × koeficient podle typu. Vždy označit jako odhad. Koeficienty zpřesňovat s každým tréninkem, kde je TF i RPE.
+Pozn.: TF i Strava RE silovou zátěž podhodnocují (svalová únava se v tepu neprojeví), sRPE ji zachytí lépe.
+
 ## 2. Forma a únava
 - **ATL** = exponenciální průměr denní zátěže 7 dní, **CTL** = 42 dní, **TSB (forma)** = CTL − ATL.
 - **ACWR** = 7denní / 28denní součet; 0,8–1,3 ok, > 1,5 riziko.
