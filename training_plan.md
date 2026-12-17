@@ -79,10 +79,12 @@ Zkouškové: leden – polovina února. Plán se ladí týden po týdnu podle te
 - Ne: 10 km progresivně — 6 km @ 6:15 (TF ≤160), 4 km @ 5:05
 - Holeň (pravá, ozvala se na tempu 4. 12.): před každým rychlejším během 10 min rozcvička; ostrá/bodová bolest → stop
 
-### T3 (14. – 20. 12.) — ~50 km (Po–Pá Plzeň, So–Ne Ústí)
-- St: 2 km WU | 3× 3 km @ 4:50–4:55, R 3:00 | 2 km CD
-- So (From Factory Ústí): Brick C — 7× (1 km @ 4:50 → stanice) v závodním pořadí bez wall balls, poslední 1 km @ 4:40. Měř přechody (Roxzone).
-- Ne: long 16 km Z2, posledních 4 km @ 5:20, 2 gely (40. a 75. min)
+### T3 (14. – 20. 12.) — testový týden ve škole, upraveno 17. 12.
+- Út 15. 12.: Síla + Ski/Row (odjeto: saně, tlaky vsedě, kladka, ski + row 1× 1000 m)
+- Pá 18. 12.: easy 25–30 min Z2 (TF ≤160) + 4× 15 s rovinky
+- **So 19. 12.: závod 5 km** — cíl 23:30–24:00 (4:42–4:48 /km), 1. km 4:50, km 2–4 4:45, 5. km naplno. Slouží zároveň jako test místo prahovky.
+- Ne 20. 12.: long 12 km Z2 (TF ≤160), gel ve 40. min; těžké nohy → 8–10 km
+- Pozn.: víkend 12.–13. 12. bez běhů (prahovka a progresivní neodběhnuty).
 
 ### T4 (21. – 27. 12.) — odlehčení, ~25 km + simulace
 - Út PM: Síla A na 60 % objemu
