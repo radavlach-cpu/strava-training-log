@@ -1,4 +1,5 @@
 activity_id,date,name,sport_type,distance_km,moving_time_sec,moving_time_fmt,avg_pace_or_speed,avg_hr,max_hr,avg_cadence,avg_watts,elevation_gain_m,suffer_score,file_path
+21395925019,2026-12-19,Vánoční 5km Děčín,Run,5.25,1438,0:23:58,4:34 /km (oficiálně 22:53.89 na 5 km),197,205,,,14,,activities/2026-12/2026-12-19_run_21395925019.md
 21359335302,2026-12-15,Síla,Workout,0,4400,1:13:20,,,,,,0,,activities/2026-12/2026-12-15_workout_21359335302.md
 21310478292,2026-12-11,Síla,Workout,0,3479,0:57:59,,103,177,,,0,,activities/2026-12/2026-12-11_workout_21310478292.md
 21294939686,2026-12-10,HYROX,HighIntensityIntervalTraining,5.00,3720,1:02:00,,,,,,0,,activities/2026-12/2026-12-10_hiit_21294939686.md

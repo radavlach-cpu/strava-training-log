@@ -6,16 +6,17 @@
 
 **Srdeční tep a zóny (BPM)**
 - Klidový tep (RHR): ~? bpm
-- Maximální tep (HRmax): 203 bpm
-- Laktátový práh (LTHR): ~185 bpm
-- Zóna 1 (Regenerace): do 130 bpm
-- Zóna 2 (Aerobní základ): 131–162 bpm
-- Zóna 3 (Tempo / Aerobic Power): 163–178 bpm
-- Zóna 4 (Laktátový práh / Threshold): 179–194 bpm
-- Zóna 5 (VO2max / Anaerobní): 195+ bpm
+- Maximální tep (HRmax): 205 bpm (naměřeno 19. 12. 2026 na 5 km závodě; dříve 203)
+- Laktátový práh (LTHR): odhad ~194–196 bpm (z 5 km závodu 19. 12. 2026, potvrdit 30min testem; dříve ~185)
+- Zóna 1 (Regenerace): do 131 bpm
+- Zóna 2 (Aerobní základ): 132–164 bpm (easy strop dál 160–162)
+- Zóna 3 (Tempo / Aerobic Power): 165–180 bpm
+- Zóna 4 (Laktátový práh / Threshold): 181–196 bpm
+- Zóna 5 (VO2max / Anaerobní): 197+ bpm
+- (Zóny od 19. 12. 2026 přepočtené z HRmax 205 stejnými poměry jako Strava; TRIMP od tohoto data s novými zónami.)
 
 **Výkonnostní benchmarky a osobní rekordy**
-- Běh 5 km: 25:05 (tempo 5:01 /km)
+- Běh 5 km: 22:53,89 (tempo 4:35 /km) — Vánoční 5km Děčín, 19. 12. 2026 (předtím 25:05)
 - Běh 8 km: 40:46 (tempo 5:07 /km)
 - Půlmaraton: 2:09:46 (tempo 6:09 /km) — 22.11.2026, Děčín, 1 gel 30 g na 12. km, den po výletu 15,6 km / +677 m
 - Concept2 Row (interval / base pace): ~2:00 /500m
